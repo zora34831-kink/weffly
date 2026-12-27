@@ -185,7 +185,16 @@ fun SettingsDialog(onClose: () -> Unit) {
                     SettingRow("BAHASA APLIKASI", "Bahasa Antarmuka", "Sistem Android (selain Indonesia jadi Inggris)", "Sistem")
                     SettingRow("ORIENTASI LAYAR (HP / TABLET)", "Mode Layar & Rotasi", "Atur orientasi layar aplikasi", "Auto Rotate")
                     Text("TEMA WARNA APLIKASI (LIVE PREVIEW)", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { listOf("Violet", "Purple Night", "Crimson", "Midnight").forEach { name -> Box(Modifier.weight(1f).background(Panel2, RoundedCornerShape(8.dp)).clickable { }.padding(8.dp)) { Column { Box(Modifier.fillMaxWidth().height(7.dp).background(Purple, CircleShape)); Text(name, color = White, fontSize = 9.sp) } } }
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf("Violet", "Purple Night", "Crimson", "Midnight").forEach { name ->
+                            Box(Modifier.weight(1f).background(Panel2, RoundedCornerShape(8.dp)).clickable { }.padding(8.dp)) {
+                                Column {
+                                    Box(Modifier.fillMaxWidth().height(7.dp).background(Purple, CircleShape))
+                                    Text(name, color = White, fontSize = 9.sp)
+                                }
+                            }
+                        }
+                    }
                 }
                 "Favorit & Kategori" -> {
                     SettingRow("MANAJEMEN MENU MULTI-FAVORIT & KATEGORI", "Kelola Favorit", "Tambah, hapus, atau atur urutan favorit", "Buka")
